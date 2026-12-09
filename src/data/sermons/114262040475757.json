@@ -85,7 +85,7 @@
         "type": "media",
         "mediaType": "mp4",
         "live": false,
-        "streamURL": "https://cloud.sermonaudio.com/media/video/abr/114262040475757.m3u8?ts=1793835928&dc=vault",
+        "streamURL": "https://cloud.sermonaudio.com/media/video/abr/114262040475757.m3u8?ts=1793835928&dc=mall",
         "thumbnailImageURL": "https://media.sermonaudio.com/thumbnails/114262040475757.jpg?ts=1793835927",
         "adaptiveBitrate": true,
         "duration": 9026,
